@@ -9,7 +9,7 @@
 Seb's workflow
 ---------------
 
-I start by creating the directory for one section:
+Start by creating the directory for my language
 
 ```sh
 cd public/content
@@ -28,7 +28,7 @@ Note that if you just want to translate one file, it might be better to select t
 cp en/welcome/welcome-to-d.md de/welcome/
 ```
 
-then translate it line-by-line (e.g. `vim de/welcome/welcome-to-d.md`) and then submit a PR for each changed file with [`splitup-prs`](https://github.com/wilzbach/splitup-prs):
+Now I translated it line-by-line (e.g. `vim de/welcome/welcome-to-d.md`) and then submit a PR for each changed file with [`splitup-prs`](https://github.com/wilzbach/splitup-prs):
 
 ```sh
 splitup-prs --prefix "[german]" -f
