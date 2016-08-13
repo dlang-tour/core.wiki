@@ -26,13 +26,13 @@ Note that if you just want to translate one file, it might be better to select t
 cp en/welcome/welcome-to-d.md de/welcome/
 ```
 
-then translate it line-by-line (e.g. `vim de/welcome/welcome-to-d.md`) and then submit a PR for each changed file with:
+then translate it line-by-line (e.g. `vim de/welcome/welcome-to-d.md`) and then submit a PR for each changed file with [`splitup-prs`](https://github.com/wilzbach/splitup-prs):
 
 ```sh
-split-up-prs --prefix "[german]" -f
+splitup-prs --prefix "[german]" -f
 ```
 
-Read the [guide](https://github.com/wilzbach/split-up-prs) of `split-up-prs` first.
+Read the [guide](https://github.com/wilzbach/splitup-prs) of `splitup-prs` first.
 Of course you can follow your used workflow to submit a PR, but please try to submit a PR per file - it makes the life of your reviewers a lot easier and it will also help you to (a) keep track of your work, (b) ensure your changes don't get stalled.
 
 Known problems
