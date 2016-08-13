@@ -4,6 +4,7 @@
 * Keep your PRs small - e.g. submit a PR for each file (The tool https://github.com/wilzbach/split-up-prs might help you)
 * Keep the English file names (UTF8 URL's are that well supported anyways)
 * Make sure to ping potential reviewers of your language on your PRs (if you know any)
+* Don't include the `index.yml` in the beginning - it will just lead to merge conflicts
 
 Seb's workflow
 ---------------
