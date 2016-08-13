@@ -8,3 +8,8 @@ Known problems
 ---------------
 
 For now some UI elements are translated, this will be fixed soon and the translation of these elements will be in the main `index.yml`.
+
+Other translate guides
+----------------------
+
+https://github.com/golang/tour/blob/master/TRANSLATE
