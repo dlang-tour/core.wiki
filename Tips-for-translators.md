@@ -3,6 +3,7 @@
 * use a dictionary or Wikipedia to find a good translation
 * Keep your PRs small - e.g. submit a PR for each file (The tool https://github.com/wilzbach/split-up-prs might help you)
 * Keep the English file names (UTF8 URL's are that well supported anyways)
+* Make sure to ping potential reviewers of your language on your PRs (if you know any)
 
 Seb's workflow
 ---------------
