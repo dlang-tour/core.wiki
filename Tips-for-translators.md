@@ -35,6 +35,11 @@ splitup-prs --prefix "[german]" -f
 Read the [guide](https://github.com/wilzbach/splitup-prs) of `splitup-prs` first.
 Of course you can follow your used workflow to submit a PR, but please try to submit a PR per file - it makes the life of your reviewers a lot easier and it will also help you to (a) keep track of your work, (b) ensure your changes don't get stalled.
 
+Open questions
+-------------
+
+- Would it help reviewers if the first committed version is the English original, s.t. it's easier to compare within a `git diff`?
+
 Known problems
 ---------------
 
