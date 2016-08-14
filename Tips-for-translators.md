@@ -3,7 +3,7 @@
 * use a dictionary or Wikipedia to find a good translation
 * Keep your PRs small - e.g. submit a PR for each file (The tool https://github.com/wilzbach/split-up-prs might help you)
 * Keep the English file names (UTF8 URL's are that well supported anyways)
-* Make sure to ping potential reviewers of your language on your PRs (if you know any) - tip: you might someone on the [D map](https://www.google.com/maps/d/edit?mid=1euIpoA6stFHlmIk1m9qbVHwP_64)
+* Make sure to ping potential reviewers of your language on your PRs (if you know any) - tip: you might find someone on the [D map](https://www.google.com/maps/d/edit?mid=1euIpoA6stFHlmIk1m9qbVHwP_64)
 * Don't include the `index.yml` in the beginning - it will just lead to merge conflicts
 
 Seb's workflow
