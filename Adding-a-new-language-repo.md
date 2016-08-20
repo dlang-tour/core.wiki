@@ -11,7 +11,7 @@
    - force-push protection
    - require CI to pass
 
-![image](https://cloud.githubusercontent.com/assets/4370550/17831257/3cffe96a-66e4-11e6-8a8e-9bcfd3c0d4aa.png)
+![image](https://cloud.githubusercontent.com/assets/4370550/17832469/fd9ba7bc-6703-11e6-9939-a00ace86b0d1.png)
 
 Open questions
 --------------
