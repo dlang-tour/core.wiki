@@ -18,3 +18,5 @@ Open questions
 
 - only allow squash commits?
 - disable wiki?
+- instructions for README
+- add to base repo?
