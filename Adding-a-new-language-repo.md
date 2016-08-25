@@ -19,7 +19,7 @@
 
 ![image](https://cloud.githubusercontent.com/assets/4370550/17952487/43f2f80e-6a6b-11e6-9d14-7c026519a3a6.png)
 
-- add it to the main repo (we use the [ISO 639-1](https://www.loc.gov/standards/iso639-2/php/code_list.php) two-letter shortform) - e.g. `git submodule add https://github.com/dlang-tour/japenese public/content/ja`
+- add it to the main repo (we use the [ISO 639-1](https://www.loc.gov/standards/iso639-2/php/code_list.php) two-letter shortform) - e.g. `git submodule add https://github.com/dlang-tour/japanese public/content/ja`
   
 
 Open questions
