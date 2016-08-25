@@ -1,6 +1,6 @@
 
 - Create the language repo on Github
-  - We use lowercase English adjectives
+  - We use lowercase English adjectives from [ISO 631-2](https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes)
   - See the other repos for a common description
 - Create an a Github team with the same name
    - Add appropriate members to the team
