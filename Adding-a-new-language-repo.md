@@ -14,6 +14,12 @@
 
 ![image](https://cloud.githubusercontent.com/assets/4370550/17832469/fd9ba7bc-6703-11e6-9939-a00ace86b0d1.png)
 
+- Configure webhook
+
+
+![image](https://cloud.githubusercontent.com/assets/4370550/17952487/43f2f80e-6a6b-11e6-9d14-7c026519a3a6.png)
+
+
 Open questions
 --------------
 
