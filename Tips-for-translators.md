@@ -9,32 +9,34 @@
 Seb's workflow
 ---------------
 
-Start by creating the directory for my language
+Start by cloning your language and the english base repo and go into your language folder:
 
 ```sh
-cd public/content
-mkdir -p de
+git@github.com:dlang-tour/english.git
+git@github.com:dlang-tour/german.git
+cd german
 ```
 
-and then copy over all language files to "my" language:
+and then copy over all language files to "your" language:
 
 ```sh
-cp -R en/welcome de
+cp -R ../english/welcome .
 ```
 
 Note that if you just want to translate one file, it might be better to select this file directly:
 
 ```sh
-cp en/welcome/welcome-to-d.md de/welcome/
+cp ../english/welcome/welcome-to-d.md welcome/
 ```
 
 Now I translated it line-by-line (e.g. `vim de/welcome/welcome-to-d.md`) and then submit a PR for each changed file with [`splitup-prs`](https://github.com/wilzbach/splitup-prs):
 
 ```sh
-splitup-prs --prefix "[german]" -f
+splitup-prs # this will simulate which files are considered
+splitup-prs -f
 ```
 
-Read the [guide](https://github.com/wilzbach/splitup-prs) of `splitup-prs` first.
+Please read the [guide](https://github.com/wilzbach/splitup-prs) of `splitup-prs` first.
 Of course you can follow your used workflow to submit a PR, but please try to submit a PR per file - it makes the life of your reviewers a lot easier and it will also help you to (a) keep track of your work, (b) ensure your changes don't get stalled.
 
 Open questions
