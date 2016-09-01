@@ -12,8 +12,8 @@ Seb's workflow
 Start by cloning your language and the english base repo and go into your language folder:
 
 ```sh
-git@github.com:dlang-tour/english.git
-git@github.com:dlang-tour/german.git
+git clone git@github.com:dlang-tour/english.git
+git clone git@github.com:dlang-tour/german.git
 cd german
 ```
 
