@@ -1,10 +1,11 @@
 
-* copy the English sources from `en` to your language and then translate line by line
-* use a dictionary or Wikipedia to find a good translation
+* Copy the English sources from [English repo](https://github.com/dlang-tour/english) to your language and then translate line by line
+* Use a dictionary or Wikipedia to find a good translation
 * Keep your PRs small - e.g. submit a PR for each file (The tool https://github.com/wilzbach/split-up-prs might help you)
 * Keep the English file names (UTF8 URLs aren't that well supported anyways)
 * Make sure to ping potential reviewers of your language on your PRs (if you know any) - tip: you might find someone on the [D map](https://www.google.com/maps/d/edit?mid=1euIpoA6stFHlmIk1m9qbVHwP_64)
 * Don't include the `index.yml` in the beginning - it will just lead to merge conflicts
+* If you make changes to the code at the bottom a section (e.g. translating the comments) and you notice that your changes aren't reflected when running the tour locally, try the **Reset** button on the code editor
 
 Seb's workflow
 ---------------
