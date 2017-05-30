@@ -16,6 +16,14 @@
 
 - Configure webhook
 
+  - **Payload URL:** https://dtour-bot.herokuapp.com/github_hook
+  - **Content type:** application/json
+  - **Secret:** (*See Slack / Ask in private message*)
+  - **Which events would you like to trigger this webhook?**
+    - Let me select individual events:
+      - Push
+      - Pull request
+
 
 ![image](https://cloud.githubusercontent.com/assets/4370550/17952487/43f2f80e-6a6b-11e6-9d14-7c026519a3a6.png)
 
