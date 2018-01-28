@@ -51,7 +51,7 @@ void main(string[] args)
     DynamicArray!int arr;
     arr ~= 1;
     foreach (e; arr)
-		e.writeln;
+        e.writeln;
 }
 ```
 
