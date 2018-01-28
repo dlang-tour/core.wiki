@@ -104,7 +104,7 @@ https://run.dlang.io/is/kW7gQr
 vibe-d
 ------
 
-```
+```d
 /+ dub.sdl:
 dependency "vibe-d" version="~>0.8.2"
 +/
