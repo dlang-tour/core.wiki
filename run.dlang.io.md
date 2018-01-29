@@ -1,3 +1,38 @@
+This page describes a few features of run.dlang.io
+If you need help, please [open an issue](https://github.com/dlang-tour/core/issues/new).
+
+Keyboard shortcuts
+------------------
+
+Keyboard shortcut | Command
+------------------|--------
+CTRL+Enter        | run
+CTRL+R            | reset
+CTRL+S            | shorten (URL will be directly copied to the clipboard)
+ALT+F             | format
+
+Regression tester
+-----------------
+
+It compares the output of all compiler from 2.060 to latest.
+
+Example:
+
+```d
+void main()
+{
+    import std.experimental.allocator; // so when was this added to Phobos?
+}
+```
+
+https://run.dlang.io/is/3R4r1U
+
+Tip: if you search for compiler errors, use `-c -o-` to speed up the run.
+You can learn more about `dreg` [here](https://github.com/dlang-tour/core-dreg).
+
+Runnable DUB packages
+---------------------
+
 run.dlang.io supports third-party libraries.
 A few examples:
 
