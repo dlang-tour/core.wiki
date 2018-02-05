@@ -30,6 +30,22 @@ https://run.dlang.io/is/3R4r1U
 Tip: if you search for compiler errors, use `-c -o-` to speed up the run.
 You can learn more about `dreg` [here](https://github.com/dlang-tour/core-dreg).
 
+Common flags
+-------------
+
+While most functionality is available via UI buttons, a few very infrequently used options aren't exposed.
+An additional benefit of adding the flag directly, is that - if a link is shared - it will be displayed immediately when the user hits on run.
+Thus, an incomplete of common LDC and DMD flags for which the Tour has added additional support.
+
+Flag | Effect
+-----|-------
+`-vcg-ast` | Display the AST tree
+`-asm` (DMD) / `-output-s` (LDC) | Show assembly
+`-c` | Just compile
+`-Xf-` | Show JSON output
+`-unittest` | Run unttests
+`-D` | Documentation build (HTML is shown)
+
 Runnable DUB packages
 ---------------------
 
