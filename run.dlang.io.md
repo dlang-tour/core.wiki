@@ -238,3 +238,15 @@ Miss your favorite library?
 ---------------------------
 
 Add it here: https://github.com/dlang-tour/core-exec/blob/master/Dockerfile
+
+
+With which parameter is dmd run?
+--------------------------------
+
+DMD's new JSON output can sometimes be helpful. Simply compile with these parameters:
+
+```
+-Xi=compilerInfo -Xf=-
+```
+
+[Example](https://run.dlang.io/is/aWJH4l)
