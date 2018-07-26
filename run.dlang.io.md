@@ -59,6 +59,14 @@ Flag | Effect
 `-unittest` | Run unttests
 `-D` | Documentation build (HTML is shown)
 
+Multiple files
+--------------
+
+run.dlang.io supports [HAR](https://github.com/marler8997/har) which allows to use multiple files in a readable way:
+
+- [simple example](https://run.dlang.io/is/ZHm2Xe)
+- [using your own minimal object.d runtime](https://run.dlang.io/is/KBOVEb)
+
 Runnable DUB packages
 ---------------------
 
