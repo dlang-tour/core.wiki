@@ -67,6 +67,20 @@ run.dlang.io supports [HAR](https://github.com/marler8997/har) which allows to u
 - [simple example](https://run.dlang.io/is/ZHm2Xe)
 - [using your own minimal object.d runtime](https://run.dlang.io/is/KBOVEb)
 
+Using DPP
+---------
+
+When a [DPP](https://github.com/atilaneves/dpp) file is detected, `dpp` will get called instead:
+
+```
+#include <stdio.h>
+void main() {
+    printf("Hello DPP.");
+}
+```
+
+https://run.dlang.io/is/QnRbFt
+
 Runnable DUB packages
 ---------------------
 
